@@ -1,0 +1,6 @@
+{
+  "name": "জামিয়াতুল আমিন আল-মাদানীয়া",
+  "description": "জামিয়াতুল আমিন আল-মাদানীয়া - ঐতিহ্যবাহী কওমী ও দ্বীনি শিক্ষা প্রতিষ্ঠান। ভর্তি তথ্য, শিক্ষা বিভাগ, পরীক্ষার ফলাফল, অনলাইন দান-সাদাকাহ ও যোগাযোগ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
